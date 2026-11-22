@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ncp135") (type "KiCad") (uri "${KIPRJMOD}/ncp135.kicad_sym") (options "") (descr ""))
+)

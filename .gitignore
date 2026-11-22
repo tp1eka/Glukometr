@@ -1,3 +1,8 @@
 *.raw
 *.log
 *.net
+*-backups/
+_autosave-*
+*.lck
+fp-info-cache
+*.kicad_prl
