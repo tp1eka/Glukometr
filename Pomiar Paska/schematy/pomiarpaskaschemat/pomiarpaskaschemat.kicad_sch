@@ -5491,6 +5491,16 @@
 		)
 		(uuid "3b73c7d5-4b22-4447-8d39-17faa2911f4a")
 	)
+	(label "VBAT"
+		(at 53.34 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e0ae97f-6dc5-4707-b460-4eeefa73b94d")
+	)
 	(label "WE1"
 		(at 240.03 55.88 0)
 		(effects
@@ -5510,6 +5520,16 @@
 			(justify left bottom)
 		)
 		(uuid "40b9db62-f0a0-49b4-96ff-ec9526d80cfb")
+	)
+	(label "VSW"
+		(at 53.34 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46a5eeeb-b280-457b-a695-606a54c39547")
 	)
 	(label "adc_WE1"
 		(at 224.79 118.11 0)
@@ -5720,6 +5740,16 @@
 			(justify left bottom)
 		)
 		(uuid "e849810a-f187-4698-aa68-b45128baf376")
+	)
+	(label "VIN"
+		(at 53.34 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ffbb5d95-f03e-4495-ad1e-f9f4f9c1e1ea")
 	)
 	(symbol
 		(lib_id "Regulator_Linear:LM317_TO-220")

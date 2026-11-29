@@ -34,6 +34,45 @@
 		(45 "User.4" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -50,6 +89,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -2133,7 +2173,7 @@
 	(footprint "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
 		(layer "F.Cu")
 		(uuid "47347c2b-ecd1-4298-a680-37b0709ad3d6")
-		(at 130.5 79)
+		(at 133 76.5)
 		(descr "TSSOP, 20 Pin (JEDEC MO-153 Var AC https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)")
 		(tags "TSSOP SO")
 		(property "Reference" "U5"
@@ -3107,7 +3147,7 @@
 			(size 1.075 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D1-K)")
+			(net "/VIN")
 			(pintype "passive")
 			(uuid "47e7bad0-410b-4e7a-86ae-36f127e88672")
 		)
@@ -3610,7 +3650,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6fb3bb18-e368-48f0-9cec-3c2b4655d08f")
-		(at 140.5375 77)
+		(at 122.5 69.5)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
@@ -3768,13 +3808,13 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "752331e0-e003-4ed1-90a5-8ce94a43e0fc")
-		(at 120.6375 79.5)
+		(at 122.5 79.5)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "1ea3edc7-6986-4dd8-b46a-64c059fe3f2b")
+			(uuid "098b42d6-7f0a-4115-9c93-0f51afdbdc84")
 			(effects
 				(font
 					(size 1 1)
@@ -3785,7 +3825,7 @@
 		(property "Value" "0,1uF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "163b78d5-23fd-41ea-b9f2-11e07228ce25")
+			(uuid "eac12556-6b26-43be-88cb-c9ce782d064b")
 			(effects
 				(font
 					(size 1 1)
@@ -3797,7 +3837,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6cef8c09-ce4f-4134-9065-57935251ad27")
+			(uuid "38bae571-f874-4ada-be55-6859df211dd1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3808,7 +3848,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "36a18946-7e20-4272-8aab-73117413b16d")
+			(uuid "21de8c40-5172-444c-9fec-a3c50599eab8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3926,7 +3966,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "762e055f-2420-40ca-acd0-94a1bdf914a8")
-		(at 140.1375 81)
+		(at 122.1 73.5)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C6"
@@ -5113,7 +5153,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D1-K)")
+			(net "/VIN")
 			(pinfunction "VI_3")
 			(pintype "power_in")
 			(uuid "b8a3a88a-0d5f-4e5d-a6d1-98c81eb0a322")
@@ -5699,7 +5739,7 @@
 			(size 2.5 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
-			(net "Net-(D1-K)")
+			(net "/VIN")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "cc3670a0-516a-4fbf-a97c-974d0538cfd7")
@@ -5709,7 +5749,7 @@
 			(size 2.5 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
-			(net "Net-(D1-A)")
+			(net "/VSW")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "3e7bd000-72f4-4f9d-82b3-959452bd9f5b")
@@ -7232,7 +7272,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.096154)
-			(net "Net-(BT1-+)")
+			(net "/VBAT")
 			(pinfunction "+_1")
 			(pintype "passive")
 			(uuid "678fce4d-ca8e-4553-b6ea-4bb0081b314e")
@@ -7867,7 +7907,7 @@
 			(size 1.075 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D1-K)")
+			(net "/VIN")
 			(pintype "passive")
 			(uuid "92112149-fbf7-4b3b-890a-bff929c5da52")
 		)
@@ -9120,7 +9160,7 @@
 			(at -2.25 -1.43 90)
 			(size 0.7 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(BT1-+)")
+			(net "/VBAT")
 			(pinfunction "A_1")
 			(pintype "passive")
 			(uuid "e038f84d-3563-4038-837a-d0ba4c1edd3d")
@@ -9129,7 +9169,7 @@
 			(at 0.75 -1.43 90)
 			(size 0.7 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-A)")
+			(net "/VSW")
 			(pinfunction "B_2")
 			(pintype "passive")
 			(uuid "a5ad56c5-67fa-4763-9615-2758a7ebac40")
