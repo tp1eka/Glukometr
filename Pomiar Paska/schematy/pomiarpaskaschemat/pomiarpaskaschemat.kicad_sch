@@ -5661,7 +5661,7 @@
 		)
 		(uuid "bfcb6f82-fae2-4c7a-9ff5-b2524f2ebc8e")
 	)
-	(label "adc_WE2"
+	(label "V_PASEK"
 		(at 134.62 138.43 0)
 		(effects
 			(font
@@ -5711,7 +5711,7 @@
 		)
 		(uuid "dd022315-ddba-4b07-91fb-3c3964f3064f")
 	)
-	(label "V_PASEK"
+	(label "adc_WE2"
 		(at 134.62 133.35 0)
 		(effects
 			(font
@@ -6893,7 +6893,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 274.32 72.39 180)
+		(at 274.32 72.39 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6903,7 +6904,7 @@
 		(dnp no)
 		(uuid "2cf3e461-a4a0-43c4-8ba3-ce24cb3664d3")
 		(property "Reference" "R16"
-			(at 275.844 71.628 0)
+			(at 272.796 71.628 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6914,7 +6915,7 @@
 			)
 		)
 		(property "Value" "2,2k"
-			(at 275.59 73.406 0)
+			(at 273.05 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
