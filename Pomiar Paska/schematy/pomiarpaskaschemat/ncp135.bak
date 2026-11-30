@@ -166,6 +166,24 @@
 				)
 			)
 			(pin power_in line
+				(at 0 6.35 270)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
 				(at 0 -3.81 90)
 				(length 2.54)
 				(name "2"

@@ -3139,6 +3139,24 @@
 					)
 				)
 				(pin power_in line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.254 0.254)
+							)
+						)
+					)
+				)
+				(pin power_in line
 					(at -5.08 1.27 0)
 					(length 2.54)
 					(name "BIAS"
@@ -3211,19 +3229,19 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -3.81 90)
+					(at 0 6.35 270)
 					(length 2.54)
-					(name "2"
+					(name "GND"
 						(effects
 							(font
-								(size 0.254 0.254)
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "GND"
+					(number "7"
 						(effects
 							(font
-								(size 0.254 0.254)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -4840,6 +4858,16 @@
 			(type default)
 		)
 		(uuid "96b3eba3-fed6-44d9-b2e0-e93fba17f75d")
+	)
+	(wire
+		(pts
+			(xy 172.72 40.64) (xy 172.72 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9af1f57d-abaa-46bd-bc53-a4ed5aa44ff5")
 	)
 	(wire
 		(pts
@@ -9040,6 +9068,102 @@
 		)
 	)
 	(symbol
+		(lib_id "ncp135:NCP135")
+		(at 172.72 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e415255-b9bd-4a30-8c30-405333f5772e")
+		(property "Reference" "U2"
+			(at 174.8633 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 172.72 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+			(at 172.72 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "b49aaaf3-123c-41fe-862a-882150ce7723")
+		)
+		(pin "3"
+			(uuid "67062a35-f268-4cd7-b22b-782ffa6dc300")
+		)
+		(pin "4"
+			(uuid "c35dc164-511a-42cb-bf65-8e2ddea7b46c")
+		)
+		(pin "5"
+			(uuid "88885f6a-ea3b-4580-925d-f8fe6b4ae718")
+		)
+		(pin "2"
+			(uuid "ff2a2fd2-8006-43eb-9db2-b25ee6aa6031")
+		)
+		(pin "1"
+			(uuid "14fdbd45-3ee5-4b76-880a-29c3f64d049e")
+		)
+		(pin "6"
+			(uuid "cb0e6f77-7194-447d-9643-60ab7d10dc66")
+		)
+		(instances
+			(project "pomiarpaskaschemat"
+				(path "/89e6d76e-64e3-4f27-b136-51ae3380f163"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 33.02 97.79 0)
 		(unit 1)
@@ -11215,6 +11339,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 172.72 40.64 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "db7c902f-85de-4ea0-bc91-5058000ce8a7")
+		(property "Reference" "#PWR033"
+			(at 172.72 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 172.72 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d15957f4-d366-47c0-b8ae-dc8ee6bee288")
+		)
+		(instances
+			(project "pomiarpaskaschemat"
+				(path "/89e6d76e-64e3-4f27-b136-51ae3380f163"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 43.18 158.75 90)
 		(unit 1)
@@ -11975,98 +12177,6 @@
 			(project "pomiarpaskaschemat"
 				(path "/89e6d76e-64e3-4f27-b136-51ae3380f163"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ncp135:NCP135")
-		(at 172.72 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fd178bb1-63a1-4e6b-acdc-abd127fac04c")
-		(property "Reference" "U2"
-			(at 172.72 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 172.72 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
-			(at 172.72 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 172.72 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "72cf8501-486e-4df2-84ac-a83a25c85a5e")
-		)
-		(pin "1"
-			(uuid "f14eeb12-a82a-48fe-8152-59f6035b1c1f")
-		)
-		(pin "3"
-			(uuid "ad3cc8f2-a7f6-4d49-8c3e-8316aa00045f")
-		)
-		(pin "4"
-			(uuid "20d9ae00-d3cd-4f70-87bd-1d3abc2bce5d")
-		)
-		(pin "6"
-			(uuid "9acf8253-84c7-4299-893f-0af18233e6ee")
-		)
-		(pin "GND"
-			(uuid "29236c25-6294-4c9e-9e5e-a00986e1d3cd")
-		)
-		(instances
-			(project "pomiarpaskaschemat"
-				(path "/89e6d76e-64e3-4f27-b136-51ae3380f163"
-					(reference "U2")
 					(unit 1)
 				)
 			)
