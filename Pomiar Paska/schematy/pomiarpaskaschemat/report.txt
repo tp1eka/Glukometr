@@ -1,0 +1,13 @@
+Info: X scale constrained.
+Info: Y scale constrained.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-F_Cu.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-B_Cu.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-F_Paste.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-B_Paste.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-F_Mask.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-B_Mask.gbr'.
+Plotted to 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\tymon\Documents\Glukometr\gerbery\pomiarpaskaschemat-job.gbrjob'.
+Info: Done.

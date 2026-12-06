@@ -1,0 +1,5 @@
+"Reference,""Qty"",""Value"",""Footprint""";;;;;
+S/N;Designator;quantity;Manufacturer part number;procurement type;Customer Note
+1;U2;1;NCP135BMT040TBG;;0,40V version WDFN6 2X2 MM
+2;U3,U4;2;AD8237ARMZ;;MSOP-8
+3;U5;1;STM32G030F6P6;;TSSOP-20
